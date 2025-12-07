@@ -1,0 +1,1 @@
+[('Игорь', 'igor@example.com', 25), ('Наташа', 'natasha@example.com', 23), ('Алексей', 'alex@example.com', 30)]

@@ -1,0 +1,2 @@
+Тип исключения: TypeError
+Сообщение: Wrong type provided

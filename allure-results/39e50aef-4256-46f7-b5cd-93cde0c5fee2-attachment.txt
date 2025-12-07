@@ -1,0 +1,3 @@
+Имя: Игорь
+Email: igor@example.com
+Возраст: 25
